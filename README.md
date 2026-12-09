@@ -184,6 +184,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Genesys Agentic Access](https://apis.io/agentic-access/genesys/genesys-agentic-access/)
 
+#### JSON Schema (175)
+
+The data models the API reads and writes.
+
+- [AcceleratorInput](https://apis.io/schemas/genesys/genesys-accelerator-input/)
+- [AcceleratorList](https://apis.io/schemas/genesys/genesys-accelerator-list/)
+- [AcceleratorSpecification](https://apis.io/schemas/genesys/genesys-accelerator-specification/)
+- [ActionMap](https://apis.io/schemas/genesys/genesys-action-map/)
+- [ADFS](https://apis.io/schemas/genesys/genesys-adfs/)
+- [AgentChecklist](https://apis.io/schemas/genesys/genesys-agent-checklist/)
+- [AnalyticsConversationWithoutAttributes](https://apis.io/schemas/genesys/genesys-analytics-conversation-without-attributes/)
+- [Assistant](https://apis.io/schemas/genesys/genesys-assistant/)
+- [AssistantCopilotVariation](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation/)
+- [AssistantCopilotVariationListing](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation-listing/)
+- [AssistantQueue](https://apis.io/schemas/genesys/genesys-assistant-queue/)
+- [AssistantQueueUsersJobsResponse](https://apis.io/schemas/genesys/genesys-assistant-queue-users-jobs-response/)
+- [AssistantQueueUsersQueryResponse](https://apis.io/schemas/genesys/genesys-assistant-queue-users-query-response/)
+- [AsyncQueryStatus](https://apis.io/schemas/genesys/genesys-async-query-status/)
+- [AuditQueryExecutionResultsResponse](https://apis.io/schemas/genesys/genesys-audit-query-execution-results-response/)
+- [AuditQueryExecutionStatusResponse](https://apis.io/schemas/genesys/genesys-audit-query-execution-status-response/)
+- [AuditQueryRequest](https://apis.io/schemas/genesys/genesys-audit-query-request/)
+- [AuditRealtimeQueryRequest](https://apis.io/schemas/genesys/genesys-audit-realtime-query-request/)
+- [AuditRealtimeQueryResultsResponse](https://apis.io/schemas/genesys/genesys-audit-realtime-query-results-response/)
+- [AuditRealtimeRelatedRequest](https://apis.io/schemas/genesys/genesys-audit-realtime-related-request/)
+- [AuthorizationPolicy](https://apis.io/schemas/genesys/genesys-authorization-policy/)
+- [AuthorizationSettings](https://apis.io/schemas/genesys/genesys-authorization-settings/)
+- [AuthzDivision](https://apis.io/schemas/genesys/genesys-authz-division/)
+- [AutoAnswerSettings](https://apis.io/schemas/genesys/genesys-auto-answer-settings/)
+- [AvailableTranslations](https://apis.io/schemas/genesys/genesys-available-translations/)
+- …and 150 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Genesys Context](https://apis.io/jsonld/genesys/genesys-context/)
+
 #### Collections (87)
 
 Postman and Open Collection request collections.
@@ -215,19 +252,51 @@ Postman and Open Collection request collections.
 - [PureCloud Platform Agent Assistants Events API](https://apis.io/collections/genesys/open-genesys-events-api/)
 - …and 62 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (76)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Genesys Platform Api Overlay](https://apis.io/overlays/genesys/genesys-platform-api-overlay/)
+- [Genesys Agent Assistants Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-agent-assistants-api-phrasing-overlay/)
+- [Genesys Agent Copilot Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-agent-copilot-api-phrasing-overlay/)
+- [Genesys Agent Ui Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-agent-ui-api-phrasing-overlay/)
+- [Genesys Ai Studio Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-ai-studio-api-phrasing-overlay/)
+- [Genesys Alerting Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-alerting-api-phrasing-overlay/)
+- [Genesys Assistant Copilot Variations Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-assistant-copilot-variations-api-phrasing-overlay/)
+- [Genesys Audit Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-audit-api-phrasing-overlay/)
+- [Genesys Authorization Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-authorization-api-phrasing-overlay/)
+- [Genesys Background Assistant Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-background-assistant-api-phrasing-overlay/)
+- [Genesys Billing Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-billing-api-phrasing-overlay/)
+- [Genesys Business Rules Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-business-rules-api-phrasing-overlay/)
+- [Genesys Carrier Services Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-carrier-services-api-phrasing-overlay/)
+- [Genesys Case Management Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-case-management-api-phrasing-overlay/)
+- [Genesys Chat Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-chat-api-phrasing-overlay/)
+- [Genesys Coaching Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-coaching-api-phrasing-overlay/)
+- [Genesys Content Management Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-content-management-api-phrasing-overlay/)
+- [Genesys Data Extensions Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-data-extensions-api-phrasing-overlay/)
+- [Genesys Data Privacy Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-data-privacy-api-phrasing-overlay/)
+- [Genesys Downloads Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-downloads-api-phrasing-overlay/)
+- [Genesys Emails Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-emails-api-phrasing-overlay/)
+- [Genesys Employee Engagement Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-employee-engagement-api-phrasing-overlay/)
+- [Genesys Events Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-events-api-phrasing-overlay/)
+- [Genesys Fax Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-fax-api-phrasing-overlay/)
+- [Genesys Flows Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-flows-api-phrasing-overlay/)
+- [Genesys Gamification Api Phrasing Overlay](https://apis.io/overlays/genesys/genesys-gamification-api-phrasing-overlay/)
+- …and 51 more published on APIs.io
 
-#### Security (3)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Genesys API Rules](https://apis.io/rules/genesys/genesys-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Genesys Authentication](https://apis.io/security/genesys/genesys-authentication/)
 - [Genesys Domain Security](https://apis.io/security/genesys/genesys-domain-security/)
 - [Genesys Trust Center](https://apis.io/security/genesys/genesys-trust-center/)
+- [Genesys Vulnerability Disclosure](https://apis.io/security/genesys/genesys-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -242,6 +311,12 @@ Published plans, tiers and prices.
 - [Genesys Plans Pricing](https://apis.io/plans/genesys/genesys-plans-pricing/)
 - [Genesys Price Estimates](https://apis.io/plans/genesys/genesys-price-estimates/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Genesys Finops](https://apis.io/finops/genesys/genesys-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -255,6 +330,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://help.genesys.cloud/)
 - [Changelog](https://developer.genesys.cloud/changelog/)
 - [Blog](https://developer.genesys.cloud/blog/)
+- [Security](https://community.genesys.com/HigherLogic/Security/SAML/localSAMLLoginService.aspx?ReturnUrl=https%3a%2f%2fcommunity.genesys.com%2fhome)
 - [Compliance](https://www.genesys.com/trust-center/compliance)
 - [Terms of service](https://www.genesys.com/company/legal/terms-of-use)
 - [Privacy policy](https://www.genesys.com/company/legal/privacy-policy)
@@ -263,18 +339,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 59.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Contract quality | 57.1 |
+| Contract governance | 31.8 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 33.9 |
-| Access clarity | 92.1 |
+| Access clarity | 97.9 |
 
-**Agent readiness 54.3** — agent-native
+**Agent readiness 50.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -285,9 +361,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -299,6 +375,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 39.2** — Telecommunications
 

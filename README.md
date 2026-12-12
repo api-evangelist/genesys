@@ -184,7 +184,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Genesys Agentic Access](https://apis.io/agentic-access/genesys/genesys-agentic-access/)
 
-#### JSON Schema (175)
+#### JSON Schema (290)
 
 The data models the API reads and writes.
 
@@ -195,6 +195,7 @@ The data models the API reads and writes.
 - [ADFS](https://apis.io/schemas/genesys/genesys-adfs/)
 - [AgentChecklist](https://apis.io/schemas/genesys/genesys-agent-checklist/)
 - [AnalyticsConversationWithoutAttributes](https://apis.io/schemas/genesys/genesys-analytics-conversation-without-attributes/)
+- [Annotation](https://apis.io/schemas/genesys/genesys-annotation/)
 - [Assistant](https://apis.io/schemas/genesys/genesys-assistant/)
 - [AssistantCopilotVariation](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation/)
 - [AssistantCopilotVariationListing](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation-listing/)
@@ -211,9 +212,8 @@ The data models the API reads and writes.
 - [AuthorizationPolicy](https://apis.io/schemas/genesys/genesys-authorization-policy/)
 - [AuthorizationSettings](https://apis.io/schemas/genesys/genesys-authorization-settings/)
 - [AuthzDivision](https://apis.io/schemas/genesys/genesys-authz-division/)
-- [AutoAnswerSettings](https://apis.io/schemas/genesys/genesys-auto-answer-settings/)
-- [AvailableTranslations](https://apis.io/schemas/genesys/genesys-available-translations/)
-- …and 150 more published on APIs.io
+- [AuthzDivisionCursorListing](https://apis.io/schemas/genesys/genesys-authz-division-cursor-listing/)
+- …and 265 more published on APIs.io
 
 #### JSON-LD (1)
 

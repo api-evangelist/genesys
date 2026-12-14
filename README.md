@@ -72,7 +72,7 @@ Genesys is a global cloud customer experience (CX) and contact center software c
 
 Everything profiled for Genesys is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/genesys/](https://apis.io/providers/genesys/)** — or go straight to one of the APIs or properties below.
 
-### APIs (87)
+### APIs (90)
 
 - [Genesys Agent Assistants API](https://apis.io/apis/genesys/genesys-agent-assistants-api/) — Manage virtual agent assistants.
 - [Genesys Agent Copilot API](https://apis.io/apis/genesys/genesys-agent-copilot-api/) — Manage agent copilot configuration.
@@ -161,6 +161,9 @@ Everything profiled for Genesys is published on APIs.io rather than in this repo
 - [Genesys Widgets API](https://apis.io/apis/genesys/genesys-widgets-api/) — Widget deployments
 - [Genesys Workforce Management API](https://apis.io/apis/genesys/genesys-workforce-management-api/) — Adherence, Schedules, Forecasts, Intraday Monitoring, Time Off Requests, Configuration
 - [Genesys O Auth API](https://apis.io/apis/genesys/genesys-oauth-api/) — OAuth clients, providers
+- [Genesys Anomaly Detection API](https://apis.io/apis/genesys/genesys-anomaly-detection-api/) — Anomaly detection and monitoring
+- [Genesys Dependencies API](https://apis.io/apis/genesys/genesys-dependencies-api/) — Dependency tracking for entities
+- [Genesys Virtual Agents API](https://apis.io/apis/genesys/genesys-virtual-agents-api/) — The Virtual Agents API from Genesys, for virtual agents.
 
 ### Published properties
 
@@ -184,7 +187,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Genesys Agentic Access](https://apis.io/agentic-access/genesys/genesys-agentic-access/)
 
-#### JSON Schema (290)
+#### JSON Schema (396)
 
 The data models the API reads and writes.
 
@@ -192,10 +195,16 @@ The data models the API reads and writes.
 - [AcceleratorList](https://apis.io/schemas/genesys/genesys-accelerator-list/)
 - [AcceleratorSpecification](https://apis.io/schemas/genesys/genesys-accelerator-specification/)
 - [ActionMap](https://apis.io/schemas/genesys/genesys-action-map/)
+- [ActivityPlanResponse](https://apis.io/schemas/genesys/genesys-activity-plan-response/)
 - [ADFS](https://apis.io/schemas/genesys/genesys-adfs/)
 - [AgentChecklist](https://apis.io/schemas/genesys/genesys-agent-checklist/)
+- [AgentGreeting](https://apis.io/schemas/genesys/genesys-agent-greeting/)
 - [AnalyticsConversationWithoutAttributes](https://apis.io/schemas/genesys/genesys-analytics-conversation-without-attributes/)
 - [Annotation](https://apis.io/schemas/genesys/genesys-annotation/)
+- [ApiUsageClientQuery](https://apis.io/schemas/genesys/genesys-api-usage-client-query/)
+- [ApiUsageOrganizationQuery](https://apis.io/schemas/genesys/genesys-api-usage-organization-query/)
+- [ApiUsageQueryResult](https://apis.io/schemas/genesys/genesys-api-usage-query-result/)
+- [ApiUsageSimpleSearch](https://apis.io/schemas/genesys/genesys-api-usage-simple-search/)
 - [Assistant](https://apis.io/schemas/genesys/genesys-assistant/)
 - [AssistantCopilotVariation](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation/)
 - [AssistantCopilotVariationListing](https://apis.io/schemas/genesys/genesys-assistant-copilot-variation-listing/)
@@ -207,13 +216,7 @@ The data models the API reads and writes.
 - [AuditQueryExecutionStatusResponse](https://apis.io/schemas/genesys/genesys-audit-query-execution-status-response/)
 - [AuditQueryRequest](https://apis.io/schemas/genesys/genesys-audit-query-request/)
 - [AuditRealtimeQueryRequest](https://apis.io/schemas/genesys/genesys-audit-realtime-query-request/)
-- [AuditRealtimeQueryResultsResponse](https://apis.io/schemas/genesys/genesys-audit-realtime-query-results-response/)
-- [AuditRealtimeRelatedRequest](https://apis.io/schemas/genesys/genesys-audit-realtime-related-request/)
-- [AuthorizationPolicy](https://apis.io/schemas/genesys/genesys-authorization-policy/)
-- [AuthorizationSettings](https://apis.io/schemas/genesys/genesys-authorization-settings/)
-- [AuthzDivision](https://apis.io/schemas/genesys/genesys-authz-division/)
-- [AuthzDivisionCursorListing](https://apis.io/schemas/genesys/genesys-authz-division-cursor-listing/)
-- …and 265 more published on APIs.io
+- …and 371 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -310,6 +313,12 @@ Published plans, tiers and prices.
 
 - [Genesys Plans Pricing](https://apis.io/plans/genesys/genesys-plans-pricing/)
 - [Genesys Price Estimates](https://apis.io/plans/genesys/genesys-price-estimates/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Genesys Rate Limits](https://apis.io/rate-limits/genesys/genesys-rate-limits/)
 
 #### FinOps (1)
 
